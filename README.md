@@ -14,7 +14,7 @@ Estou em constante busca de aperfeiçoamento na área de tecnologia, com foco em
 
 ## Let's Connect :handshake:
 
-<a href="https://www.linkedin.com/in/leticia-model-92baa7269/"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-128.png" width="40"></a>## Hi there 👋
+<a href="https://www.linkedin.com/in/leticia-model-92baa7269/"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-128.png" width="40"></a>
 
 <!--
 **leticiapanham152-alt/leticiapanham152-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
